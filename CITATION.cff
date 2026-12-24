@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and this software. Include the release tag or commit used."
+type: software
+title: "Conditional information geometry of initial density levels in self-gravitating systems: Equilibrium response and local multistability from phase-space filling constraints"
+authors:
+  - family-names: Takeuchi
+    given-names: Tsutomu T.
+    orcid: "https://orcid.org/0000-0001-8416-7673"
+repository-code: "https://github.com/TsutomuTakeuchiTTT/conditional-gravity"
+license: MIT

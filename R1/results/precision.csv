@@ -1,0 +1,13 @@
+table,quantity,rows,max_abs_difference
+folds,cstar,91,0.0
+folds,Estar,91,0.0
+folds,beta,91,0.0
+folds,L,91,0.0
+folds,B3,91,0.0
+comparisons,ratio,846,3.546048e-26
+comparisons,gap,846,3.51921e-26
+comparisons,barrier,846,8.794396e-26
+shifts,shift,423,1.802356295e-23
+switch,difference,174,2.6e-39
+switch,u1_F,174,0.0
+switch,u1_A,174,0.0

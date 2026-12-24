@@ -1,0 +1,12 @@
+.venv/
+build/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.aux
+*.out
+*.png
+*.pdf
+legacy/previews/
+R1/high/

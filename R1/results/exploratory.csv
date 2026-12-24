@@ -1,0 +1,19 @@
+q,c,d,delta,status
+0.55,2.55,0.7,0.048465700811627109969734272518408,ArithmeticError Local Newton iteration failed
+0.55,2.6,0.7,0.098465700811627109969734272518408,ArithmeticError Local Newton iteration failed
+0.545,2.55,0.7,0.23950634534761316737936430668355,ArithmeticError Local Newton iteration failed
+0.545,2.6,0.7,0.28950634534761316737936430668355,TypeError no ordering relation is defined for complex numbers
+0.54,2.55,0.7,0.42169909250462396841722104846477,ArithmeticError Local Newton iteration failed
+0.54,2.6,0.7,0.47169909250462396841722104846477,TypeError no ordering relation is defined for complex numbers
+0.535,2.55,0.7,0.59475007362811286855026633831744,ValueError Positive masses required. Use fix on the BG map only.
+0.535,2.6,0.7,0.64475007362811286855026633831744,ValueError Positive masses required. Use fix on the BG map only.
+0.53,2.55,0.7,0.7585011691338031129871122459376,ValueError Positive masses required. Use fix on the BG map only.
+0.53,2.6,0.7,0.8085011691338031129871122459376,ValueError Positive masses required. Use fix on the BG map only.
+0.525,2.55,0.7,0.91291592578133410403489012253781,ValueError Positive masses required. Use fix on the BG map only.
+0.525,2.6,0.7,0.96291592578133410403489012253781,ValueError Positive masses required. Use fix on the BG map only.
+0.52,2.55,0.7,1.0580627194863345297896384276757,ArithmeticError Local Newton iteration failed
+0.52,2.6,0.7,1.1080627194863345297896384276757,ValueError Positive masses required. Use fix on the BG map only.
+0.515,2.55,0.7,1.1940967720144615419655524627609,ValueError Positive masses required. Use fix on the BG map only.
+0.515,2.6,0.7,1.2440967720144615419655524627609,ValueError Positive masses required. Use fix on the BG map only.
+0.51,2.55,0.7,1.3212420126471016346462232290719,ArithmeticError Local Newton iteration failed
+0.51,2.6,0.7,1.3712420126471016346462232290719,ValueError Positive masses required. Use fix on the BG map only.
